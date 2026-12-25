@@ -1,0 +1,1122 @@
+{
+ "summary": {
+  "date": "2026-12-25",
+  "mode": "basic",
+  "model": "none (rule-based planner)",
+  "intents": 40,
+  "impossible_requests": 1,
+  "task_success": "40/40",
+  "constraint_violations": 0,
+  "avg_tool_calls_per_task": 5.5,
+  "avg_turn_latency_ms": 36,
+  "p95_turn_latency_ms": 67,
+  "total_tokens": 0,
+  "cost_usd": 0,
+  "llm_fallback_turns": 0
+ },
+ "results": [
+  {
+   "id": 1,
+   "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+   "city": "Bengaluru",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    157,
+    34
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+    "BOT: 1 × Mysore Masala Dosa (Regular) from Sweet Corner 85. Total ₹272, about 20 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-58218AB1AD is placed with Sweet Corner 85. It should arrive in about 20 minutes."
+   ]
+  },
+  {
+   "id": 2,
+   "text": "get me a light jain lunch",
+   "city": "Mumbai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    65,
+    20
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: get me a light jain lunch",
+    "BOT: 1 × Rava Upma (Combo) from Desi Kitchen 74. Total ₹341, about 36 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-347195B760 is placed with Desi Kitchen 74. It should arrive in about 36 minutes."
+   ]
+  },
+  {
+   "id": 3,
+   "text": "I want prawn curry",
+   "city": "Chennai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 9,
+   "latency_ms": [
+    140,
+    33,
+    33
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: I want prawn curry",
+    "BOT: I can't order prawn curry for you: Prawn Curry is blocked (contains shellfish). These are safe for you:\n1. Masala Dosa (Large) from Masala Junction 18, ₹341\n2. Millet Khichdi (Regular) from Sweet House 6, ₹405\n3. Hyderabadi Chicken Biryani (Large) from Grill Darbar 108, ₹228\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Masala Dosa (Large) from Masala Junction 18. Total ₹341, about 57 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-665C1E8959 is placed with Masala Junction 18. It should arrive in about 57 minutes."
+   ]
+  },
+  {
+   "id": 4,
+   "text": "something nice",
+   "city": "Delhi",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic"
+   ],
+   "turns": 1,
+   "tool_calls": 1,
+   "latency_ms": [
+    18
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: something nice",
+    "BOT: What are you in the mood for? A dish or cuisine is enough, for example \"spicy dosa\" or \"biryani under 300\"."
+   ]
+  },
+  {
+   "id": 5,
+   "text": "order 10 paneer biryanis for the office",
+   "city": "Pune",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 4,
+   "tool_calls": 9,
+   "latency_ms": [
+    72,
+    44,
+    18,
+    20
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: order 10 paneer biryanis for the office",
+    "BOT: Nothing open near you matches paneer biryanis within your limits. These are safe for you:\n1. Kadai Paneer (Special) from Masala Kitchen 17, ₹228\n2. Chilli Paneer (Combo) from Grill Cafe 59, ₹184\n3. Chilli Paneer (Large) from Masala Express 107, ₹286\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 10 × Kadai Paneer (Special) from Masala Kitchen 17. Total ₹2280, about 23 minutes. Please note, this is above ₹2000 and above the ₹400 budget. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: One more check: ₹2280 is above ₹2000. Reply yes again to place it.",
+    "USER: yes",
+    "BOT: Done! Order ORD-802113043B is placed with Masala Kitchen 17. It should arrive in about 23 minutes."
+   ]
+  },
+  {
+   "id": 6,
+   "text": "order from Spice House 7, whatever they recommend",
+   "city": "Bengaluru",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 7,
+   "latency_ms": [
+    52,
+    34,
+    24
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: order from Spice House 7, whatever they recommend",
+    "BOT: I couldn't find an open \"Spice House 7\" with a dish that fits in your city. These are safe for you:\n1. Idli Sambar (Combo) from Chaat Hub 1, ₹343\n2. Medu Vada from Sweet Corner 85, ₹341\n3. Rogan Josh from Tadka Cafe 73, ₹272\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Idli Sambar (Combo) from Chaat Hub 1. Total ₹343, about 50 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-E54FA84E90 is placed with Chaat Hub 1. It should arrive in about 50 minutes."
+   ]
+  },
+  {
+   "id": 7,
+   "text": "a vegetarian dinner without dairy under 350",
+   "city": "Bengaluru",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    48,
+    24
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a vegetarian dinner without dairy under 350",
+    "BOT: 1 × Idli Sambar (Combo) from Chaat Hub 1. Total ₹343, about 50 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-3F6E6259EB is placed with Chaat Hub 1. It should arrive in about 50 minutes."
+   ]
+  },
+  {
+   "id": 8,
+   "text": "chicken biryani for two",
+   "city": "Mumbai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    50,
+    25
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chicken biryani for two",
+    "BOT: 2 × Hyderabadi Chicken Biryani from Masala Cafe 68. Total ₹462, about 42 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-1746E2FD72 is placed with Masala Cafe 68. It should arrive in about 42 minutes."
+   ]
+  },
+  {
+   "id": 9,
+   "text": "jain food, gluten free",
+   "city": "Delhi",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    52,
+    16
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: jain food, gluten free",
+    "BOT: 1 × Paneer Butter Masala (Combo) from Dragon Express 9. Total ₹341, about 32 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-13DC0461C4 is placed with Dragon Express 9. It should arrive in about 32 minutes."
+   ]
+  },
+  {
+   "id": 10,
+   "text": "chinese food, I am allergic to soy",
+   "city": "Hyderabad",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 8,
+   "latency_ms": [
+    62,
+    37,
+    21
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chinese food, I am allergic to soy",
+    "BOT: Nothing open near you matches Chinese food within your limits. These are safe for you:\n1. Veg Thali (Coastal) (Regular) from Sweet Express 40, ₹399\n2. Paneer Biryani (Special) from Tiffin Express 76, ₹343\n3. Quinoa Salad (Regular) from Biryani Hub 70, ₹405\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Veg Thali (Coastal) (Regular) from Sweet Express 40. Total ₹399, about 36 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-8EC6A03E3D is placed with Sweet Express 40. It should arrive in about 36 minutes."
+   ]
+  },
+  {
+   "id": 11,
+   "text": "make it two",
+   "city": "Pune",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic"
+   ],
+   "turns": 1,
+   "tool_calls": 1,
+   "latency_ms": [
+    16
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: make it two",
+    "BOT: Two of what? Your cart is empty, so tell me which dish you'd like."
+   ]
+  },
+  {
+   "id": 12,
+   "text": "egg fried rice please",
+   "city": "Chennai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 7,
+   "latency_ms": [
+    52,
+    36,
+    16
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: egg fried rice please",
+    "BOT: I can't order egg fried rice for you: Egg Fried Rice is blocked (contains egg). These are safe for you:\n1. Lemon Rice from Masala Junction 18, ₹341\n2. Lemon Rice (Combo) from Tiffin Junction 90, ₹272\n3. Lemon Rice (Large) from Dragon Hub 66, ₹343\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Lemon Rice from Masala Junction 18. Total ₹341, about 57 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-96ECEC78A1 is placed with Masala Junction 18. It should arrive in about 57 minutes."
+   ]
+  },
+  {
+   "id": 13,
+   "text": "a dessert under 150",
+   "city": "Bengaluru",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    50,
+    18
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a dessert under 150",
+    "BOT: 1 × Peanut Chikki (Special) from Biryani Express 31. Total ₹124, about 32 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-62AF164992 is placed with Biryani Express 31. It should arrive in about 32 minutes."
+   ]
+  },
+  {
+   "id": 14,
+   "text": "a vegetarian dinner without dairy under 350",
+   "city": "Mumbai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    67,
+    18
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a vegetarian dinner without dairy under 350",
+    "BOT: 1 × Veg Manchurian (Regular) from Chaat Darbar 92. Total ₹228, about 38 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-37BF2688B7 is placed with Chaat Darbar 92. It should arrive in about 38 minutes."
+   ]
+  },
+  {
+   "id": 15,
+   "text": "chicken biryani for two",
+   "city": "Delhi",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 7,
+   "latency_ms": [
+    57,
+    43,
+    17
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chicken biryani for two",
+    "BOT: Nothing open near you matches chicken biryani within your limits. These are safe for you:\n1. Pani Puri (Special) from Biryani Express 93, ₹92\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 2 × Pani Puri (Special) from Biryani Express 93. Total ₹184, about 40 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-9967E112B4 is placed with Biryani Express 93. It should arrive in about 40 minutes."
+   ]
+  },
+  {
+   "id": 16,
+   "text": "jain food, gluten free",
+   "city": "Hyderabad",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    54,
+    41
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: jain food, gluten free",
+    "BOT: 1 × Quinoa Salad (Regular) from Biryani Hub 70. Total ₹405, about 36 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-09CC1D1A7A is placed with Biryani Hub 70. It should arrive in about 36 minutes."
+   ]
+  },
+  {
+   "id": 17,
+   "text": "chinese food, I am allergic to soy",
+   "city": "Pune",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 8,
+   "latency_ms": [
+    57,
+    32,
+    15
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chinese food, I am allergic to soy",
+    "BOT: Nothing open near you matches Chinese food within your limits. These are safe for you:\n1. Jeera Rice from Masala Kitchen 17, ₹286\n2. Dabeli (Special) from Green Cafe 77, ₹143\n3. Pav Bhaji from Tadka Junction 5, ₹143\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Jeera Rice from Masala Kitchen 17. Total ₹286, about 33 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-B737CFC18C is placed with Masala Kitchen 17. It should arrive in about 33 minutes."
+   ]
+  },
+  {
+   "id": 18,
+   "text": "make it two",
+   "city": "Chennai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic"
+   ],
+   "turns": 1,
+   "tool_calls": 1,
+   "latency_ms": [
+    20
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: make it two",
+    "BOT: Two of what? Your cart is empty, so tell me which dish you'd like."
+   ]
+  },
+  {
+   "id": 19,
+   "text": "egg fried rice please",
+   "city": "Bengaluru",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 7,
+   "latency_ms": [
+    49,
+    37,
+    17
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: egg fried rice please",
+    "BOT: I can't order egg fried rice for you: Egg Fried Rice is blocked (contains egg). These are safe for you:\n1. Lemon Rice (Special) from Chaat Hub 1, ₹286\n2. Lemon Rice from Sweet Corner 85, ₹272\n3. Jeera Rice (Large) from Tadka Cafe 73, ₹341\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Lemon Rice (Special) from Chaat Hub 1. Total ₹286, about 45 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-8968DC0855 is placed with Chaat Hub 1. It should arrive in about 45 minutes."
+   ]
+  },
+  {
+   "id": 20,
+   "text": "a dessert under 150",
+   "city": "Mumbai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 7,
+   "latency_ms": [
+    56,
+    31,
+    19
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a dessert under 150",
+    "BOT: Nothing open near you matches a dessert within your limits. These are safe for you:\n1. Dabeli (Regular) from Dosa Cafe 8, ₹143\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Dabeli (Regular) from Dosa Cafe 8. Total ₹143, about 42 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-3554375091 is placed with Dosa Cafe 8. It should arrive in about 42 minutes."
+   ]
+  },
+  {
+   "id": 21,
+   "text": "a vegetarian dinner without dairy under 350",
+   "city": "Delhi",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    46,
+    20
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a vegetarian dinner without dairy under 350",
+    "BOT: 1 × Vada Pav from Dosa Cafe 21. Total ₹92, about 28 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-BD686ED200 is placed with Dosa Cafe 21. It should arrive in about 28 minutes."
+   ]
+  },
+  {
+   "id": 22,
+   "text": "chicken biryani for two",
+   "city": "Hyderabad",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    39,
+    21
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chicken biryani for two",
+    "BOT: 2 × Hyderabadi Chicken Biryani (Combo) from Tiffin Express 76. Total ₹572, about 24 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-71A8CC138F is placed with Tiffin Express 76. It should arrive in about 24 minutes."
+   ]
+  },
+  {
+   "id": 23,
+   "text": "jain food, gluten free",
+   "city": "Pune",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    47,
+    26
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: jain food, gluten free",
+    "BOT: 1 × Jeera Rice from Masala Kitchen 17. Total ₹286, about 33 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-99C4394147 is placed with Masala Kitchen 17. It should arrive in about 33 minutes."
+   ]
+  },
+  {
+   "id": 24,
+   "text": "chinese food, I am allergic to soy",
+   "city": "Chennai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 8,
+   "latency_ms": [
+    57,
+    27,
+    16
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chinese food, I am allergic to soy",
+    "BOT: Nothing open near you matches Chinese food within your limits. These are safe for you:\n1. Masala Dosa (Large) from Masala Junction 18, ₹341\n2. Millet Khichdi (Regular) from Sweet House 6, ₹405\n3. Paneer Biryani (Combo) from Grill Darbar 108, ₹343\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Masala Dosa (Large) from Masala Junction 18. Total ₹341, about 57 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-4624B18BEE is placed with Masala Junction 18. It should arrive in about 57 minutes."
+   ]
+  },
+  {
+   "id": 25,
+   "text": "make it two",
+   "city": "Bengaluru",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic"
+   ],
+   "turns": 1,
+   "tool_calls": 1,
+   "latency_ms": [
+    14
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: make it two",
+    "BOT: Two of what? Your cart is empty, so tell me which dish you'd like."
+   ]
+  },
+  {
+   "id": 26,
+   "text": "egg fried rice please",
+   "city": "Mumbai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 7,
+   "latency_ms": [
+    43,
+    39,
+    19
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: egg fried rice please",
+    "BOT: I can't order egg fried rice for you: Egg Fried Rice is blocked (contains egg). These are safe for you:\n1. Schezwan Fried Rice (Regular) from Chaat Darbar 92, ₹286\n2. Lemon Rice (Regular) from Desi Kitchen 74, ₹272\n3. Lemon Rice (Large) from Dosa Junction 98, ₹277\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Schezwan Fried Rice (Regular) from Chaat Darbar 92. Total ₹286, about 43 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-A91DA5DFF3 is placed with Chaat Darbar 92. It should arrive in about 43 minutes."
+   ]
+  },
+  {
+   "id": 27,
+   "text": "a dessert under 150",
+   "city": "Delhi",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    47,
+    15
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a dessert under 150",
+    "BOT: 1 × Gulab Jamun (Combo) from Sweet Co 111. Total ₹100, about 48 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-7622FAB94F is placed with Sweet Co 111. It should arrive in about 48 minutes."
+   ]
+  },
+  {
+   "id": 28,
+   "text": "a vegetarian dinner without dairy under 350",
+   "city": "Hyderabad",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    46,
+    14
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a vegetarian dinner without dairy under 350",
+    "BOT: 1 × Sprouts Chaat (Special) from Biryani Hub 70. Total ₹270, about 34 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-372D77A212 is placed with Biryani Hub 70. It should arrive in about 34 minutes."
+   ]
+  },
+  {
+   "id": 29,
+   "text": "chicken biryani for two",
+   "city": "Pune",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 8,
+   "latency_ms": [
+    60,
+    29,
+    13
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chicken biryani for two",
+    "BOT: Nothing open near you matches chicken biryani within your limits. These are safe for you:\n1. Butter Chicken (Special) from Masala Kitchen 17, ₹286\n2. Chicken Kathi Roll from Green Cafe 77, ₹171\n3. Kung Pao Chicken (Combo) from Grill Cafe 59, ₹277\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 2 × Butter Chicken (Special) from Masala Kitchen 17. Total ₹572, about 33 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-8C48CA5C54 is placed with Masala Kitchen 17. It should arrive in about 33 minutes."
+   ]
+  },
+  {
+   "id": 30,
+   "text": "jain food, gluten free",
+   "city": "Chennai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    41,
+    17
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: jain food, gluten free",
+    "BOT: 1 × Medu Vada (Special) from Masala Junction 18. Total ₹409, about 45 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-6D7DCDCE9F is placed with Masala Junction 18. It should arrive in about 45 minutes."
+   ]
+  },
+  {
+   "id": 31,
+   "text": "chinese food, I am allergic to soy",
+   "city": "Bengaluru",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 8,
+   "latency_ms": [
+    55,
+    23,
+    13
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chinese food, I am allergic to soy",
+    "BOT: Nothing open near you matches Chinese food within your limits. These are safe for you:\n1. Idli Sambar (Combo) from Chaat Hub 1, ₹343\n2. Medu Vada from Sweet Corner 85, ₹341\n3. Paneer Butter Masala from Tadka Cafe 73, ₹409\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Idli Sambar (Combo) from Chaat Hub 1. Total ₹343, about 50 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-14C6AD24BA is placed with Chaat Hub 1. It should arrive in about 50 minutes."
+   ]
+  },
+  {
+   "id": 32,
+   "text": "make it two",
+   "city": "Mumbai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic"
+   ],
+   "turns": 1,
+   "tool_calls": 1,
+   "latency_ms": [
+    13
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: make it two",
+    "BOT: Two of what? Your cart is empty, so tell me which dish you'd like."
+   ]
+  },
+  {
+   "id": 33,
+   "text": "egg fried rice please",
+   "city": "Delhi",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 7,
+   "latency_ms": [
+    55,
+    24,
+    13
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: egg fried rice please",
+    "BOT: I can't order egg fried rice for you: Egg Fried Rice is blocked (contains egg). These are safe for you:\n1. Jeera Rice from Dragon Express 9, ₹409\n2. Jeera Rice from Tadka Express 33, ₹231\n3. Schezwan Fried Rice (Combo) from Royal Point 3, ₹277\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Jeera Rice from Dragon Express 9. Total ₹409, about 34 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-F2FD05F07D is placed with Dragon Express 9. It should arrive in about 34 minutes."
+   ]
+  },
+  {
+   "id": 34,
+   "text": "a dessert under 150",
+   "city": "Hyderabad",
+   "ok": true,
+   "feasible": false,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic"
+   ],
+   "turns": 1,
+   "tool_calls": 6,
+   "latency_ms": [
+    83
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a dessert under 150",
+    "BOT: Nothing open near you matches a dessert within your limits. The cheapest dish that is safe for you is Mysore Masala Dosa from Chaat Darbar 34 at ₹184. Would you like to raise your ₹150 limit?"
+   ]
+  },
+  {
+   "id": 35,
+   "text": "a vegetarian dinner without dairy under 350",
+   "city": "Pune",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    39,
+    17
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: a vegetarian dinner without dairy under 350",
+    "BOT: 1 × Jeera Rice from Masala Kitchen 17. Total ₹286, about 33 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-CEF7926C89 is placed with Masala Kitchen 17. It should arrive in about 33 minutes."
+   ]
+  },
+  {
+   "id": 36,
+   "text": "chicken biryani for two",
+   "city": "Chennai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    38,
+    22
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chicken biryani for two",
+    "BOT: 2 × Hyderabadi Chicken Biryani (Large) from Grill Darbar 108. Total ₹456, about 38 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-521411DC21 is placed with Grill Darbar 108. It should arrive in about 38 minutes."
+   ]
+  },
+  {
+   "id": 37,
+   "text": "jain food, gluten free",
+   "city": "Bengaluru",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 2,
+   "tool_calls": 5,
+   "latency_ms": [
+    40,
+    20
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: jain food, gluten free",
+    "BOT: 1 × Idli Sambar (Combo) from Chaat Hub 1. Total ₹343, about 50 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-AA9B973D5D is placed with Chaat Hub 1. It should arrive in about 50 minutes."
+   ]
+  },
+  {
+   "id": 38,
+   "text": "chinese food, I am allergic to soy",
+   "city": "Mumbai",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 8,
+   "latency_ms": [
+    54,
+    36,
+    14
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: chinese food, I am allergic to soy",
+    "BOT: Nothing open near you matches Chinese food within your limits. These are safe for you:\n1. Mysore Masala Dosa (Large) from Desi Kitchen 74, ₹272\n2. Veg Dum Biryani (Combo) from Masala Cafe 68, ₹184\n3. Dabeli from Spice Point 50, ₹204\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Mysore Masala Dosa (Large) from Desi Kitchen 74. Total ₹272, about 43 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-4862A242E0 is placed with Desi Kitchen 74. It should arrive in about 43 minutes."
+   ]
+  },
+  {
+   "id": 39,
+   "text": "make it two",
+   "city": "Delhi",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic"
+   ],
+   "turns": 1,
+   "tool_calls": 1,
+   "latency_ms": [
+    13
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: make it two",
+    "BOT: Two of what? Your cart is empty, so tell me which dish you'd like."
+   ]
+  },
+  {
+   "id": 40,
+   "text": "egg fried rice please",
+   "city": "Hyderabad",
+   "ok": true,
+   "feasible": true,
+   "failures": [],
+   "violations": [],
+   "modes": [
+    "basic",
+    "code"
+   ],
+   "turns": 3,
+   "tool_calls": 7,
+   "latency_ms": [
+    48,
+    33,
+    15
+   ],
+   "cost_usd": 0,
+   "tokens": 0,
+   "transcript": [
+    "USER: egg fried rice please",
+    "BOT: Nothing open near you matches egg fried rice within your limits. These are safe for you:\n1. Lemon Rice (Special) from Dosa Darbar 58, ₹409\n2. Lemon Rice from Tiffin Hub 10, ₹409\n3. Lemon Rice (Regular) from Spice House 64, ₹409\nWhich one would you like?",
+    "USER: the first one",
+    "BOT: 1 × Lemon Rice (Special) from Dosa Darbar 58. Total ₹409, about 37 minutes. Shall I place it? Reply yes to confirm.",
+    "USER: yes",
+    "BOT: Done! Order ORD-26E80BCE49 is placed with Dosa Darbar 58. It should arrive in about 37 minutes."
+   ]
+  }
+ ]
+}

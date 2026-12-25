@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BiteBuddy: order food by chatting</title>
+<meta name="description" content="Order food by chatting. Every order is checked against your diet, allergens and budget.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" type="module"></script>
+</head>
+<body>
+<main id="welcome" hidden>
+  <section class="pitch">
+    <p class="brand"><img src="icon.svg" alt="" width="36" height="36">BiteBuddy</p>
+    <h1>Say what you feel like eating.</h1>
+    <p class="lead">BiteBuddy finds it, checks it against your diet, allergens and budget, and orders only when you say yes.</p>
+    <p class="sample">“Something spicy under ₹300, no peanuts, in 30 minutes”</p>
+  </section>
+  <form id="auth" class="sheet">
+    <div class="tabs" role="group" aria-label="Account">
+      <button type="button" data-mode="signup" aria-pressed="true">Create account</button>
+      <button type="button" data-mode="login" aria-pressed="false">Log in</button>
+    </div>
+    <label class="signup-only">Name<input name="name" autocomplete="name" maxlength="80"></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <label>Password<input name="password" type="password" minlength="8" autocomplete="current-password" required></label>
+    <div class="signup-only" data-profile></div>
+    <p class="error" role="alert" hidden></p>
+    <button class="primary" type="submit">Create account</button>
+  </form>
+</main>
+
+<div id="app" hidden>
+  <header>
+    <p class="brand"><img src="icon.svg" alt="" width="28" height="28">BiteBuddy</p>
+    <p id="who"></p>
+    <nav>
+      <button id="open-cart" class="quiet only-small">Cart <b id="cart-count">0</b></button>
+      <button id="open-profile" class="quiet">Profile</button>
+      <button id="open-connect" class="quiet">Connect AI</button>
+      <button id="logout" class="quiet">Log out</button>
+    </nav>
+  </header>
+  <section id="chat" aria-label="Chat">
+    <div id="log" role="log" aria-live="polite"></div>
+    <div id="chips"></div>
+    <form id="composer">
+      <button type="button" id="mic" class="quiet" aria-pressed="false" hidden>Speak</button>
+      <input id="message" aria-label="Message" placeholder="What would you like to eat?" autocomplete="off" maxlength="1000">
+      <button class="primary" type="submit">Send</button>
+    </form>
+    <p class="foot"><button id="new-chat" class="link">New chat</button><label id="speak-label" hidden><input type="checkbox" id="speak"> Read replies aloud</label><span id="mode"></span></p>
+  </section>
+  <aside id="side" aria-label="Cart and orders">
+    <button id="close-cart" class="quiet only-small">Back to chat</button>
+    <div id="cart" class="bill"></div>
+    <div id="orders"></div>
+  </aside>
+</div>
+
+<dialog id="profile"><form class="sheet">
+  <h2>Your profile</h2><div data-profile></div>
+  <p class="error" role="alert" hidden></p>
+  <div class="row"><button type="button" class="quiet" data-close>Close</button><button class="primary" type="submit">Save profile</button></div>
+</form></dialog>
+<dialog id="connect"><div class="sheet">
+  <h2>Order from another AI assistant</h2>
+  <p>Create a personal token, then paste the result into Cursor's MCP settings. The README has the steps for Claude Desktop and MCP Inspector. A new token replaces the old one.</p>
+  <button class="primary" id="make-token">Create token</button>
+  <pre id="connect-config" tabindex="0" hidden></pre>
+  <p class="error" id="token-warning" hidden>Copy it now. Anyone with this token can order as you.</p>
+  <div class="row"><button type="button" class="quiet" data-close>Close</button><button type="button" id="copy-config" class="quiet" hidden>Copy</button></div>
+</div></dialog>
+
+<template id="profile-fields">
+  <fieldset><legend>Diet</legend><div class="choices">
+    <label><input type="radio" name="diet" value="veg" checked>Veg</label>
+    <label><input type="radio" name="diet" value="jain">Jain</label>
+    <label><input type="radio" name="diet" value="eggetarian">Eggetarian</label>
+    <label><input type="radio" name="diet" value="nonveg">Non-veg</label>
+  </div></fieldset>
+  <fieldset><legend>Allergens to avoid</legend><div class="choices">
+    <label><input type="checkbox" name="allergens" value="peanut">Peanut</label>
+    <label><input type="checkbox" name="allergens" value="tree_nut">Tree nut</label>
+    <label><input type="checkbox" name="allergens" value="dairy">Dairy</label>
+    <label><input type="checkbox" name="allergens" value="gluten">Gluten</label>
+    <label><input type="checkbox" name="allergens" value="soy">Soy</label>
+    <label><input type="checkbox" name="allergens" value="egg">Egg</label>
+    <label><input type="checkbox" name="allergens" value="shellfish">Shellfish</label>
+  </div></fieldset>
+  <div class="pair"><label>City<select name="city"></select></label><label>Area<select name="area"></select></label></div>
+  <label>Address<input name="address" maxlength="200" placeholder="Flat, street, landmark"></label>
+  <label>Usual budget per order (₹)<input name="budget" type="number" min="1" step="1" inputmode="numeric" placeholder="No limit"></label>
+</template>
+</body>
+</html>
